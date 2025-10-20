@@ -1,0 +1,13 @@
+header{
+    text-align: center;
+    background-color: blue;
+    color: yellow;
+}
+footer{
+    background-color: yellow;
+    text-align: right;
+    color: blue;
+}
+h2{
+    text-align: center;
+}
